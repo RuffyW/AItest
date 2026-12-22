@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Einkaufsliste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Einkaufsliste</h1>
+    <form id="formular">
+      <input id="eingabe" type="text" placeholder="Artikel eingeben" aria-label="Artikel" autocomplete="off">
+      <button type="submit">Hinzufügen</button>
+    </form>
+    <p id="leer" class="hinweis">Die Einkaufsliste ist leer.</p>
+    <ul id="liste"></ul>
+  </main>
+  <script src="liste.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
